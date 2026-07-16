@@ -1,0 +1,154 @@
+{
+  "employees": [
+    {
+      "id": "EMP001",
+      "name": "Alice Johnson",
+      "department": "Engineering",
+      "position": "Senior Software Engineer",
+      "salary": {
+        "2024": {
+          "January":   { "basic": 7200, "bonus": 800,  "deductions": 540,  "net": 7460 },
+          "February":  { "basic": 7200, "bonus": 0,    "deductions": 540,  "net": 6660 },
+          "March":     { "basic": 7200, "bonus": 1000, "deductions": 540,  "net": 7660 },
+          "April":     { "basic": 7200, "bonus": 0,    "deductions": 540,  "net": 6660 },
+          "May":       { "basic": 7200, "bonus": 500,  "deductions": 540,  "net": 7160 },
+          "June":      { "basic": 7200, "bonus": 0,    "deductions": 540,  "net": 6660 },
+          "July":      { "basic": 7400, "bonus": 700,  "deductions": 555,  "net": 7545 },
+          "August":    { "basic": 7400, "bonus": 0,    "deductions": 555,  "net": 6845 },
+          "September": { "basic": 7400, "bonus": 0,    "deductions": 555,  "net": 6845 },
+          "October":   { "basic": 7400, "bonus": 1200, "deductions": 555,  "net": 8045 },
+          "November":  { "basic": 7400, "bonus": 0,    "deductions": 555,  "net": 6845 },
+          "December":  { "basic": 7400, "bonus": 2000, "deductions": 555,  "net": 8845 }
+        },
+        "2025": {
+          "January":   { "basic": 7800, "bonus": 900,  "deductions": 585,  "net": 8115 },
+          "February":  { "basic": 7800, "bonus": 0,    "deductions": 585,  "net": 7215 },
+          "March":     { "basic": 7800, "bonus": 1100, "deductions": 585,  "net": 8315 },
+          "April":     { "basic": 7800, "bonus": 0,    "deductions": 585,  "net": 7215 },
+          "May":       { "basic": 7800, "bonus": 600,  "deductions": 585,  "net": 7815 },
+          "June":      { "basic": 7800, "bonus": 0,    "deductions": 585,  "net": 7215 }
+        }
+      }
+    },
+    {
+      "id": "EMP002",
+      "name": "Bob Martinez",
+      "department": "Marketing",
+      "position": "Marketing Manager",
+      "salary": {
+        "2024": {
+          "January":   { "basic": 6000, "bonus": 600,  "deductions": 450,  "net": 6150 },
+          "February":  { "basic": 6000, "bonus": 0,    "deductions": 450,  "net": 5550 },
+          "March":     { "basic": 6000, "bonus": 800,  "deductions": 450,  "net": 6350 },
+          "April":     { "basic": 6000, "bonus": 0,    "deductions": 450,  "net": 5550 },
+          "May":       { "basic": 6000, "bonus": 400,  "deductions": 450,  "net": 5950 },
+          "June":      { "basic": 6000, "bonus": 0,    "deductions": 450,  "net": 5550 },
+          "July":      { "basic": 6200, "bonus": 500,  "deductions": 465,  "net": 6235 },
+          "August":    { "basic": 6200, "bonus": 0,    "deductions": 465,  "net": 5735 },
+          "September": { "basic": 6200, "bonus": 0,    "deductions": 465,  "net": 5735 },
+          "October":   { "basic": 6200, "bonus": 900,  "deductions": 465,  "net": 6635 },
+          "November":  { "basic": 6200, "bonus": 0,    "deductions": 465,  "net": 5735 },
+          "December":  { "basic": 6200, "bonus": 1500, "deductions": 465,  "net": 7235 }
+        },
+        "2025": {
+          "January":   { "basic": 6500, "bonus": 700,  "deductions": 487,  "net": 6713 },
+          "February":  { "basic": 6500, "bonus": 0,    "deductions": 487,  "net": 6013 },
+          "March":     { "basic": 6500, "bonus": 850,  "deductions": 487,  "net": 6863 },
+          "April":     { "basic": 6500, "bonus": 0,    "deductions": 487,  "net": 6013 },
+          "May":       { "basic": 6500, "bonus": 450,  "deductions": 487,  "net": 6463 },
+          "June":      { "basic": 6500, "bonus": 0,    "deductions": 487,  "net": 6013 }
+        }
+      }
+    },
+    {
+      "id": "EMP003",
+      "name": "Clara Chen",
+      "department": "Human Resources",
+      "position": "HR Specialist",
+      "salary": {
+        "2024": {
+          "January":   { "basic": 5000, "bonus": 400,  "deductions": 375,  "net": 5025 },
+          "February":  { "basic": 5000, "bonus": 0,    "deductions": 375,  "net": 4625 },
+          "March":     { "basic": 5000, "bonus": 600,  "deductions": 375,  "net": 5225 },
+          "April":     { "basic": 5000, "bonus": 0,    "deductions": 375,  "net": 4625 },
+          "May":       { "basic": 5000, "bonus": 300,  "deductions": 375,  "net": 4925 },
+          "June":      { "basic": 5000, "bonus": 0,    "deductions": 375,  "net": 4625 },
+          "July":      { "basic": 5200, "bonus": 350,  "deductions": 390,  "net": 5160 },
+          "August":    { "basic": 5200, "bonus": 0,    "deductions": 390,  "net": 4810 },
+          "September": { "basic": 5200, "bonus": 0,    "deductions": 390,  "net": 4810 },
+          "October":   { "basic": 5200, "bonus": 700,  "deductions": 390,  "net": 5510 },
+          "November":  { "basic": 5200, "bonus": 0,    "deductions": 390,  "net": 4810 },
+          "December":  { "basic": 5200, "bonus": 1200, "deductions": 390,  "net": 6010 }
+        },
+        "2025": {
+          "January":   { "basic": 5500, "bonus": 500,  "deductions": 412,  "net": 5588 },
+          "February":  { "basic": 5500, "bonus": 0,    "deductions": 412,  "net": 5088 },
+          "March":     { "basic": 5500, "bonus": 650,  "deductions": 412,  "net": 5738 },
+          "April":     { "basic": 5500, "bonus": 0,    "deductions": 412,  "net": 5088 },
+          "May":       { "basic": 5500, "bonus": 350,  "deductions": 412,  "net": 5438 },
+          "June":      { "basic": 5500, "bonus": 0,    "deductions": 412,  "net": 5088 }
+        }
+      }
+    },
+    {
+      "id": "EMP004",
+      "name": "David Kim",
+      "department": "Finance",
+      "position": "Financial Analyst",
+      "salary": {
+        "2024": {
+          "January":   { "basic": 6500, "bonus": 700,  "deductions": 487,  "net": 6713 },
+          "February":  { "basic": 6500, "bonus": 0,    "deductions": 487,  "net": 6013 },
+          "March":     { "basic": 6500, "bonus": 900,  "deductions": 487,  "net": 6913 },
+          "April":     { "basic": 6500, "bonus": 0,    "deductions": 487,  "net": 6013 },
+          "May":       { "basic": 6500, "bonus": 500,  "deductions": 487,  "net": 6513 },
+          "June":      { "basic": 6500, "bonus": 0,    "deductions": 487,  "net": 6013 },
+          "July":      { "basic": 6800, "bonus": 600,  "deductions": 510,  "net": 6890 },
+          "August":    { "basic": 6800, "bonus": 0,    "deductions": 510,  "net": 6290 },
+          "September": { "basic": 6800, "bonus": 0,    "deductions": 510,  "net": 6290 },
+          "October":   { "basic": 6800, "bonus": 1100, "deductions": 510,  "net": 7390 },
+          "November":  { "basic": 6800, "bonus": 0,    "deductions": 510,  "net": 6290 },
+          "December":  { "basic": 6800, "bonus": 1800, "deductions": 510,  "net": 8090 }
+        },
+        "2025": {
+          "January":   { "basic": 7100, "bonus": 800,  "deductions": 532,  "net": 7368 },
+          "February":  { "basic": 7100, "bonus": 0,    "deductions": 532,  "net": 6568 },
+          "March":     { "basic": 7100, "bonus": 950,  "deductions": 532,  "net": 7518 },
+          "April":     { "basic": 7100, "bonus": 0,    "deductions": 532,  "net": 6568 },
+          "May":       { "basic": 7100, "bonus": 550,  "deductions": 532,  "net": 7118 },
+          "June":      { "basic": 7100, "bonus": 0,    "deductions": 532,  "net": 6568 }
+        }
+      }
+    },
+    {
+      "id": "EMP005",
+      "name": "Eva Patel",
+      "department": "Design",
+      "position": "UX Designer",
+      "salary": {
+        "2024": {
+          "January":   { "basic": 5800, "bonus": 500,  "deductions": 435,  "net": 5865 },
+          "February":  { "basic": 5800, "bonus": 0,    "deductions": 435,  "net": 5365 },
+          "March":     { "basic": 5800, "bonus": 700,  "deductions": 435,  "net": 6065 },
+          "April":     { "basic": 5800, "bonus": 0,    "deductions": 435,  "net": 5365 },
+          "May":       { "basic": 5800, "bonus": 350,  "deductions": 435,  "net": 5715 },
+          "June":      { "basic": 5800, "bonus": 0,    "deductions": 435,  "net": 5365 },
+          "July":      { "basic": 6000, "bonus": 450,  "deductions": 450,  "net": 6000 },
+          "August":    { "basic": 6000, "bonus": 0,    "deductions": 450,  "net": 5550 },
+          "September": { "basic": 6000, "bonus": 0,    "deductions": 450,  "net": 5550 },
+          "October":   { "basic": 6000, "bonus": 950,  "deductions": 450,  "net": 6500 },
+          "November":  { "basic": 6000, "bonus": 0,    "deductions": 450,  "net": 5550 },
+          "December":  { "basic": 6000, "bonus": 1600, "deductions": 450,  "net": 7150 }
+        },
+        "2025": {
+          "January":   { "basic": 6300, "bonus": 600,  "deductions": 472,  "net": 6428 },
+          "February":  { "basic": 6300, "bonus": 0,    "deductions": 472,  "net": 5828 },
+          "March":     { "basic": 6300, "bonus": 750,  "deductions": 472,  "net": 6578 },
+          "April":     { "basic": 6300, "bonus": 0,    "deductions": 472,  "net": 5828 },
+          "May":       { "basic": 6300, "bonus": 400,  "deductions": 472,  "net": 6228 },
+          "June":      { "basic": 6300, "bonus": 0,    "deductions": 472,  "net": 5828 }
+        }
+      }
+    }
+  ]
+}
