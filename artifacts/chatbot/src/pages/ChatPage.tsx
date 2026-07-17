@@ -6,28 +6,29 @@ import { useChatbot, Message } from '../lib/chatbot';
 
 export default function ChatPage() {
   const { processQuery, isDataLoaded } = useChatbot();
-  
+
+  // رسالة الترحيب الافتراضية بالعربية
   const [messages, setMessages] = useState<Message[]>([
     {
       id: 'welcome',
       role: 'bot',
-      content: "Hello 👋 I'm your smart assistant. Type your employee number, month, and year to get your salary details.",
-    }
+      content: 'مرحبًا 👋 أنا مساعد الموارد البشرية الذكي. اكتب رقم الموظف والشهر والسنة لعرض تفاصيل الراتب.',
+    },
   ]);
-  
+
   const [inputValue, setInputValue] = useState('');
   const [isThinking, setIsThinking] = useState(false);
   const scrollAreaRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  // Auto-scroll to bottom
+  // التمرير التلقائي إلى آخر رسالة
   useEffect(() => {
     if (scrollAreaRef.current) {
       scrollAreaRef.current.scrollTop = scrollAreaRef.current.scrollHeight;
     }
   }, [messages, isThinking]);
 
-  // Focus input on load
+  // تركيز حقل الإدخال عند التحميل
   useEffect(() => {
     inputRef.current?.focus();
   }, []);
@@ -36,30 +37,33 @@ export default function ChatPage() {
     const text = inputValue.trim();
     if (!text || isThinking) return;
 
-    // Add user message
-    const userMsg: Message = { id: Date.now().toString(), role: 'user', content: text };
+    // إضافة رسالة المستخدم
+    const userMsg: Message = {
+      id: Date.now().toString(),
+      role: 'user',
+      content: text,
+    };
     setMessages((prev) => [...prev, userMsg]);
     setInputValue('');
     setIsThinking(true);
 
-    // Process and respond with delay
+    // معالجة الرد مع تأخير لمحاكاة التفكير
     setTimeout(() => {
-      const responseText = processQuery(text);
-      const isFormattedText = responseText.includes('─────────────────────');
-      
+      const result = processQuery(text);
+
       const botMsg: Message = {
         id: (Date.now() + 1).toString(),
         role: 'bot',
-        content: responseText,
-        isFormattedText,
+        content: result.text,
+        salaryData: result.salaryData,
       };
-      
+
       setMessages((prev) => [...prev, botMsg]);
       setIsThinking(false);
-      
-      // Re-focus input after bot replies
+
+      // إعادة التركيز على حقل الإدخال
       setTimeout(() => inputRef.current?.focus(), 10);
-    }, 1200 + Math.random() * 500); // 1.2 - 1.7s simulated delay
+    }, 1200 + Math.random() * 500); // تأخير من 1.2 إلى 1.7 ثانية
   };
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
@@ -70,48 +74,65 @@ export default function ChatPage() {
   };
 
   return (
-    <div className="flex flex-col h-[100dvh] w-full bg-background items-center font-sans">
-      <div className="w-full h-full max-w-4xl flex flex-col bg-background sm:shadow-2xl sm:my-0 relative overflow-hidden">
-        
-        {/* Header */}
+    /* dir="rtl" لجعل الواجهة من اليمين إلى اليسار */
+    <div dir="rtl" className="flex flex-col h-[100dvh] w-full bg-background items-center font-sans">
+      <div className="w-full h-full max-w-4xl flex flex-col bg-background sm:shadow-2xl relative overflow-hidden">
+
+        {/* شريط العنوان */}
         <header className="flex-none h-16 sm:h-20 bg-white border-b border-gray-100 flex items-center px-4 sm:px-8 z-10 shrink-0">
           <div className="flex items-center gap-4">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center shadow-sm text-white">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-bl from-indigo-500 to-violet-600 flex items-center justify-center shadow-sm text-white">
               <Bot size={22} />
             </div>
             <div>
-              <h1 className="font-semibold text-gray-900 text-lg leading-tight">HR Assistant</h1>
+              <h1 className="font-semibold text-gray-900 text-lg leading-tight">
+                مساعد الموارد البشرية
+              </h1>
               <p className="text-xs font-medium text-emerald-600 flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                Online
+                متاح الآن
               </p>
             </div>
           </div>
         </header>
 
-        {/* Scrollable Messages Area */}
-        <main 
+        {/* منطقة الرسائل القابلة للتمرير */}
+        <main
           ref={scrollAreaRef}
           className="flex-1 overflow-y-auto px-4 sm:px-8 py-6 pb-32 scroll-smooth"
           data-testid="message-list"
         >
           {messages.map((msg) => (
-            <MessageBubble 
-              key={msg.id} 
-              role={msg.role} 
-              content={msg.content} 
-              isFormattedText={msg.isFormattedText} 
+            <MessageBubble
+              key={msg.id}
+              role={msg.role}
+              content={msg.content}
+              salaryData={msg.salaryData}
             />
           ))}
-          
+
+          {/* مؤشر التفكير */}
           {isThinking && (
             <MessageBubble role="bot" content={<TypingIndicator />} />
           )}
         </main>
 
-        {/* Sticky Input Bar */}
+        {/* شريط الإدخال الثابت */}
         <div className="absolute bottom-0 w-full p-4 sm:p-6 bg-gradient-to-t from-background via-background/95 to-transparent pt-12">
           <div className="relative max-w-3xl mx-auto flex items-center shadow-lg rounded-full bg-white border border-gray-100 p-1.5 group focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+
+            {/* زر الإرسال (على اليسار في RTL) */}
+            <button
+              onClick={handleSend}
+              disabled={!inputValue.trim() || isThinking || !isDataLoaded}
+              className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-primary text-white hover:bg-primary/90 disabled:opacity-50 disabled:hover:bg-primary transition-all active:scale-95"
+              data-testid="button-send"
+              aria-label="إرسال الرسالة"
+            >
+              <SendHorizontal size={20} />
+            </button>
+
+            {/* حقل الإدخال */}
             <input
               ref={inputRef}
               type="text"
@@ -119,25 +140,18 @@ export default function ChatPage() {
               onChange={(e) => setInputValue(e.target.value)}
               onKeyDown={handleKeyDown}
               disabled={isThinking || !isDataLoaded}
-              placeholder="Type your employee number, month and year..."
-              className="flex-1 bg-transparent px-4 sm:px-6 py-3 text-[15px] text-gray-800 placeholder-gray-400 focus:outline-none disabled:opacity-50"
+              placeholder="اكتب رقم الموظف والشهر والسنة..."
+              className="flex-1 bg-transparent px-4 sm:px-6 py-3 text-[15px] text-gray-800 placeholder-gray-400 focus:outline-none disabled:opacity-50 text-right"
               data-testid="input-chat"
+              dir="rtl"
             />
-            <button
-              onClick={handleSend}
-              disabled={!inputValue.trim() || isThinking || !isDataLoaded}
-              className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-primary text-white hover:bg-primary/90 disabled:opacity-50 disabled:hover:bg-primary transition-all active:scale-95"
-              data-testid="button-send"
-              aria-label="Send message"
-            >
-              <SendHorizontal size={20} className="ml-0.5" />
-            </button>
           </div>
-          
+
+          {/* تذييل الصفحة */}
           <div className="text-center mt-3">
-             <p className="text-[11px] text-gray-400 font-medium tracking-wide uppercase">
-               Confidential HR Salary System
-             </p>
+            <p className="text-[11px] text-gray-400 font-medium tracking-wide uppercase">
+              نظام الرواتب السري — الموارد البشرية
+            </p>
           </div>
         </div>
 
