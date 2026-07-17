@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "PYFUx8zqYpuCghOgCJ8z6"
+uri = "file://artifacts/bayna-video/public/audio/bg_music.mp3"
+type = "audio"
+title = "HR product demo background music"

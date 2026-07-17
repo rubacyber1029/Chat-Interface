@@ -1,0 +1,27 @@
+kind = "video"
+previewPath = "/bayna-video/"
+title = "بينة — فيديو تعريفي"
+version = "1.0.0"
+id = "artifacts/bayna-video"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/bayna-video/" ]
+localPort = 18178
+
+[services.development]
+run = "pnpm --filter @workspace/bayna-video run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/bayna-video", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/bayna-video/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18178"
+BASE_PATH = "/bayna-video/"
