@@ -22,6 +22,7 @@ export interface EmployeeData {
   name: string;
   department: string;
   position: string;
+  password: string;
   salary: {
     [year: string]: {
       [month: string]: SalaryDetails;
@@ -82,7 +83,7 @@ function normalizeNumerals(text: string): string {
 }
 
 /** تنسيق المبلغ المالي */
-function formatCurrency(val: number): string {
+export function formatCurrency(val: number): string {
   return `${val.toLocaleString('ar-SA')} ﷼`;
 }
 
@@ -90,7 +91,11 @@ function formatCurrency(val: number): string {
 // الـ Hook الرئيسي (Main Hook)
 // ==============================
 
-export function useChatbot() {
+/**
+ * useChatbot — يقبل رقم الموظف المسجّل دخوله من localStorage
+ * ويعالج المدخل (الشهر + السنة فقط) بدون الحاجة لرقم الموظف في النص
+ */
+export function useChatbot(loggedInEmployeeId: string) {
   const [data, setData] = useState<EmployeeData[] | null>(null);
 
   // جلب بيانات الموظفين من data.json
@@ -103,38 +108,30 @@ export function useChatbot() {
       .catch((err) => console.error('فشل تحميل بيانات الموظفين', err));
   }, []);
 
+  /** اسم الموظف الحالي بعد تحميل البيانات */
+  const currentEmployee = data?.find((e) => e.id === loggedInEmployeeId) ?? null;
+
   /**
-   * معالجة استعلام المستخدم وإرجاع رد النص وبيانات الراتب المنظمة
+   * معالجة استعلام المستخدم (الشهر + السنة فقط)
+   * رقم الموظف يُؤخذ تلقائياً من loggedInEmployeeId
    */
   const processQuery = (userInput: string): { text: string; salaryData?: SalaryPayload } => {
     if (!data) {
       return { text: 'جاري تحميل البيانات، يرجى المحاولة مرة أخرى بعد لحظة.' };
     }
 
+    const employee = data.find((e) => e.id === loggedInEmployeeId);
+    if (!employee) {
+      return { text: 'لم يتم التعرف على حسابك. يرجى إعادة تسجيل الدخول.' };
+    }
+
     const normalized = normalizeNumerals(userInput.trim());
 
-    // ── 1. استخراج رقم الموظف ─────────────────────────────────
-    const empIdMatch = normalized.match(/EMP\d{3}/i);
-    const foundEmpId = empIdMatch ? empIdMatch[0].toUpperCase() : null;
-
-    if (!foundEmpId) {
-      return {
-        text: 'يرجى تضمين رقم الموظف (مثال: EMP001) مع الشهر والسنة للحصول على تفاصيل الراتب.',
-      };
-    }
-
-    const employee = data.find((e) => e.id === foundEmpId);
-    if (!employee) {
-      return {
-        text: `لم أتمكن من العثور على موظف برقم ${foundEmpId}. يرجى التحقق من الرقم والمحاولة مجدداً.`,
-      };
-    }
-
-    // ── 2. استخراج السنة ─────────────────────────────────────
+    // ── 1. استخراج السنة ─────────────────────────────────────
     const yearMatch = normalized.match(/20\d{2}/);
     const foundYear = yearMatch ? yearMatch[0] : null;
 
-    // ── 3. استخراج الشهر (عربي أو إنجليزي) ──────────────────
+    // ── 2. استخراج الشهر (عربي أو إنجليزي) ──────────────────
     let foundMonthEn: string | null = null;
     let foundMonthAr: string | null = null;
 
@@ -165,26 +162,26 @@ export function useChatbot() {
 
     if (!foundMonthEn || !foundYear) {
       return {
-        text: `وجدت الموظف **${employee.name}**، لكن يرجى تحديد الشهر والسنة للحصول على تفاصيل الراتب.`,
+        text: 'يرجى كتابة الشهر والسنة للحصول على تفاصيل الراتب. مثال: مارس 2025',
       };
     }
 
-    // ── 4. البحث عن بيانات الراتب ────────────────────────────
+    // ── 3. البحث عن بيانات الراتب ────────────────────────────
     const yearData = employee.salary[foundYear];
     if (!yearData) {
       return {
-        text: `لا تتوفر بيانات راتب للموظف **${employee.name}** في سنة ${foundYear}.`,
+        text: `لا تتوفر بيانات راتب لسنة ${foundYear}.`,
       };
     }
 
     const monthData = yearData[foundMonthEn];
     if (!monthData) {
       return {
-        text: `لا تتوفر بيانات راتب للموظف **${employee.name}** في شهر ${foundMonthAr} ${foundYear}.`,
+        text: `لا تتوفر بيانات راتب لشهر ${foundMonthAr} ${foundYear}.`,
       };
     }
 
-    // ── 5. حساب إجمالي الخصومات من قائمة التفاصيل ───────────
+    // ── 4. حساب إجمالي الخصومات من قائمة التفاصيل ───────────
     const totalDeductions =
       monthData.detections && monthData.detections.length > 0
         ? monthData.detections.reduce((sum, d) => sum + d.amount, 0)
@@ -209,5 +206,5 @@ export function useChatbot() {
     };
   };
 
-  return { processQuery, isDataLoaded: data !== null };
+  return { processQuery, isDataLoaded: data !== null, currentEmployee };
 }

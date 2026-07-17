@@ -7,28 +7,252 @@
       "position": "مهندسة برمجيات أولى",
       "salary": {
         "2024": {
-          "January":   { "basic": 7200, "bonus": 800,  "net": 7460, "detections": [{"reason": "تأخير", "date": "2024-01-08", "amount": 200}, {"reason": "غياب", "date": "2024-01-22", "amount": 340}] },
-          "February":  { "basic": 7200, "bonus": 0,    "net": 6660, "detections": [{"reason": "تأخير", "date": "2024-02-14", "amount": 540}] },
-          "March":     { "basic": 7200, "bonus": 1000, "net": 7660, "detections": [{"reason": "تأخير", "date": "2024-03-05", "amount": 300}, {"reason": "خصم إداري", "date": "2024-03-19", "amount": 240}] },
-          "April":     { "basic": 7200, "bonus": 0,    "net": 6660, "detections": [{"reason": "غياب", "date": "2024-04-11", "amount": 540}] },
-          "May":       { "basic": 7200, "bonus": 500,  "net": 7160, "detections": [{"reason": "تأخير", "date": "2024-05-03", "amount": 540}] },
-          "June":      { "basic": 7200, "bonus": 0,    "net": 6660, "detections": [{"reason": "تأخير", "date": "2024-06-17", "amount": 540}] },
-          "July":      { "basic": 7400, "bonus": 700,  "net": 7545, "detections": [{"reason": "تأخير", "date": "2024-07-09", "amount": 300}, {"reason": "غياب نصف يوم", "date": "2024-07-23", "amount": 255}] },
-          "August":    { "basic": 7400, "bonus": 0,    "net": 6845, "detections": [{"reason": "غياب", "date": "2024-08-15", "amount": 555}] },
-          "September": { "basic": 7400, "bonus": 0,    "net": 6845, "detections": [{"reason": "تأخير", "date": "2024-09-04", "amount": 555}] },
-          "October":   { "basic": 7400, "bonus": 1200, "net": 8045, "detections": [{"reason": "تأخير", "date": "2024-10-21", "amount": 555}] },
-          "November":  { "basic": 7400, "bonus": 0,    "net": 6845, "detections": [{"reason": "غياب", "date": "2024-11-06", "amount": 555}] },
-          "December":  { "basic": 7400, "bonus": 2000, "net": 8845, "detections": [{"reason": "تأخير", "date": "2024-12-12", "amount": 555}] }
+          "January": {
+            "basic": 7200,
+            "bonus": 800,
+            "net": 7460,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-01-08",
+                "amount": 200
+              },
+              {
+                "reason": "غياب",
+                "date": "2024-01-22",
+                "amount": 340
+              }
+            ]
+          },
+          "February": {
+            "basic": 7200,
+            "bonus": 0,
+            "net": 6660,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-02-14",
+                "amount": 540
+              }
+            ]
+          },
+          "March": {
+            "basic": 7200,
+            "bonus": 1000,
+            "net": 7660,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-03-05",
+                "amount": 300
+              },
+              {
+                "reason": "خصم إداري",
+                "date": "2024-03-19",
+                "amount": 240
+              }
+            ]
+          },
+          "April": {
+            "basic": 7200,
+            "bonus": 0,
+            "net": 6660,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-04-11",
+                "amount": 540
+              }
+            ]
+          },
+          "May": {
+            "basic": 7200,
+            "bonus": 500,
+            "net": 7160,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-05-03",
+                "amount": 540
+              }
+            ]
+          },
+          "June": {
+            "basic": 7200,
+            "bonus": 0,
+            "net": 6660,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-06-17",
+                "amount": 540
+              }
+            ]
+          },
+          "July": {
+            "basic": 7400,
+            "bonus": 700,
+            "net": 7545,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-07-09",
+                "amount": 300
+              },
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2024-07-23",
+                "amount": 255
+              }
+            ]
+          },
+          "August": {
+            "basic": 7400,
+            "bonus": 0,
+            "net": 6845,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-08-15",
+                "amount": 555
+              }
+            ]
+          },
+          "September": {
+            "basic": 7400,
+            "bonus": 0,
+            "net": 6845,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-09-04",
+                "amount": 555
+              }
+            ]
+          },
+          "October": {
+            "basic": 7400,
+            "bonus": 1200,
+            "net": 8045,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-10-21",
+                "amount": 555
+              }
+            ]
+          },
+          "November": {
+            "basic": 7400,
+            "bonus": 0,
+            "net": 6845,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-11-06",
+                "amount": 555
+              }
+            ]
+          },
+          "December": {
+            "basic": 7400,
+            "bonus": 2000,
+            "net": 8845,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-12-12",
+                "amount": 555
+              }
+            ]
+          }
         },
         "2025": {
-          "January":   { "basic": 7800, "bonus": 900,  "net": 8115, "detections": [{"reason": "تأخير", "date": "2025-01-07", "amount": 585}] },
-          "February":  { "basic": 7800, "bonus": 0,    "net": 7215, "detections": [{"reason": "غياب", "date": "2025-02-18", "amount": 585}] },
-          "March":     { "basic": 7800, "bonus": 1100, "net": 8315, "detections": [{"reason": "تأخير", "date": "2025-03-03", "amount": 50}, {"reason": "غياب", "date": "2025-03-10", "amount": 150}, {"reason": "خصم إداري", "date": "2025-03-20", "amount": 385}] },
-          "April":     { "basic": 7800, "bonus": 0,    "net": 7215, "detections": [{"reason": "تأخير", "date": "2025-04-09", "amount": 585}] },
-          "May":       { "basic": 7800, "bonus": 600,  "net": 7815, "detections": [{"reason": "غياب نصف يوم", "date": "2025-05-14", "amount": 585}] },
-          "June":      { "basic": 7800, "bonus": 0,    "net": 7215, "detections": [{"reason": "تأخير", "date": "2025-06-25", "amount": 585}] }
+          "January": {
+            "basic": 7800,
+            "bonus": 900,
+            "net": 8115,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-01-07",
+                "amount": 585
+              }
+            ]
+          },
+          "February": {
+            "basic": 7800,
+            "bonus": 0,
+            "net": 7215,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2025-02-18",
+                "amount": 585
+              }
+            ]
+          },
+          "March": {
+            "basic": 7800,
+            "bonus": 1100,
+            "net": 8315,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-03-03",
+                "amount": 50
+              },
+              {
+                "reason": "غياب",
+                "date": "2025-03-10",
+                "amount": 150
+              },
+              {
+                "reason": "خصم إداري",
+                "date": "2025-03-20",
+                "amount": 385
+              }
+            ]
+          },
+          "April": {
+            "basic": 7800,
+            "bonus": 0,
+            "net": 7215,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-04-09",
+                "amount": 585
+              }
+            ]
+          },
+          "May": {
+            "basic": 7800,
+            "bonus": 600,
+            "net": 7815,
+            "detections": [
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2025-05-14",
+                "amount": 585
+              }
+            ]
+          },
+          "June": {
+            "basic": 7800,
+            "bonus": 0,
+            "net": 7215,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-06-25",
+                "amount": 585
+              }
+            ]
+          }
         }
-      }
+      },
+      "password": "pass001"
     },
     {
       "id": "EMP002",
@@ -37,28 +261,242 @@
       "position": "مدير تسويق",
       "salary": {
         "2024": {
-          "January":   { "basic": 6000, "bonus": 600,  "net": 6150, "detections": [{"reason": "تأخير", "date": "2024-01-10", "amount": 250}, {"reason": "غياب", "date": "2024-01-25", "amount": 200}] },
-          "February":  { "basic": 6000, "bonus": 0,    "net": 5550, "detections": [{"reason": "غياب", "date": "2024-02-07", "amount": 450}] },
-          "March":     { "basic": 6000, "bonus": 800,  "net": 6350, "detections": [{"reason": "تأخير", "date": "2024-03-12", "amount": 450}] },
-          "April":     { "basic": 6000, "bonus": 0,    "net": 5550, "detections": [{"reason": "غياب", "date": "2024-04-03", "amount": 450}] },
-          "May":       { "basic": 6000, "bonus": 400,  "net": 5950, "detections": [{"reason": "تأخير", "date": "2024-05-19", "amount": 450}] },
-          "June":      { "basic": 6000, "bonus": 0,    "net": 5550, "detections": [{"reason": "غياب نصف يوم", "date": "2024-06-06", "amount": 450}] },
-          "July":      { "basic": 6200, "bonus": 500,  "net": 6235, "detections": [{"reason": "تأخير", "date": "2024-07-15", "amount": 300}, {"reason": "خصم إداري", "date": "2024-07-28", "amount": 165}] },
-          "August":    { "basic": 6200, "bonus": 0,    "net": 5735, "detections": [{"reason": "غياب", "date": "2024-08-22", "amount": 465}] },
-          "September": { "basic": 6200, "bonus": 0,    "net": 5735, "detections": [{"reason": "تأخير", "date": "2024-09-11", "amount": 465}] },
-          "October":   { "basic": 6200, "bonus": 900,  "net": 6635, "detections": [{"reason": "غياب", "date": "2024-10-16", "amount": 465}] },
-          "November":  { "basic": 6200, "bonus": 0,    "net": 5735, "detections": [{"reason": "تأخير", "date": "2024-11-20", "amount": 465}] },
-          "December":  { "basic": 6200, "bonus": 1500, "net": 7235, "detections": [{"reason": "تأخير", "date": "2024-12-04", "amount": 465}] }
+          "January": {
+            "basic": 6000,
+            "bonus": 600,
+            "net": 6150,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-01-10",
+                "amount": 250
+              },
+              {
+                "reason": "غياب",
+                "date": "2024-01-25",
+                "amount": 200
+              }
+            ]
+          },
+          "February": {
+            "basic": 6000,
+            "bonus": 0,
+            "net": 5550,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-02-07",
+                "amount": 450
+              }
+            ]
+          },
+          "March": {
+            "basic": 6000,
+            "bonus": 800,
+            "net": 6350,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-03-12",
+                "amount": 450
+              }
+            ]
+          },
+          "April": {
+            "basic": 6000,
+            "bonus": 0,
+            "net": 5550,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-04-03",
+                "amount": 450
+              }
+            ]
+          },
+          "May": {
+            "basic": 6000,
+            "bonus": 400,
+            "net": 5950,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-05-19",
+                "amount": 450
+              }
+            ]
+          },
+          "June": {
+            "basic": 6000,
+            "bonus": 0,
+            "net": 5550,
+            "detections": [
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2024-06-06",
+                "amount": 450
+              }
+            ]
+          },
+          "July": {
+            "basic": 6200,
+            "bonus": 500,
+            "net": 6235,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-07-15",
+                "amount": 300
+              },
+              {
+                "reason": "خصم إداري",
+                "date": "2024-07-28",
+                "amount": 165
+              }
+            ]
+          },
+          "August": {
+            "basic": 6200,
+            "bonus": 0,
+            "net": 5735,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-08-22",
+                "amount": 465
+              }
+            ]
+          },
+          "September": {
+            "basic": 6200,
+            "bonus": 0,
+            "net": 5735,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-09-11",
+                "amount": 465
+              }
+            ]
+          },
+          "October": {
+            "basic": 6200,
+            "bonus": 900,
+            "net": 6635,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-10-16",
+                "amount": 465
+              }
+            ]
+          },
+          "November": {
+            "basic": 6200,
+            "bonus": 0,
+            "net": 5735,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-11-20",
+                "amount": 465
+              }
+            ]
+          },
+          "December": {
+            "basic": 6200,
+            "bonus": 1500,
+            "net": 7235,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-12-04",
+                "amount": 465
+              }
+            ]
+          }
         },
         "2025": {
-          "January":   { "basic": 6500, "bonus": 700,  "net": 6713, "detections": [{"reason": "تأخير", "date": "2025-01-14", "amount": 487}] },
-          "February":  { "basic": 6500, "bonus": 0,    "net": 6013, "detections": [{"reason": "غياب", "date": "2025-02-05", "amount": 487}] },
-          "March":     { "basic": 6500, "bonus": 850,  "net": 6863, "detections": [{"reason": "تأخير", "date": "2025-03-03", "amount": 200}, {"reason": "غياب نصف يوم", "date": "2025-03-17", "amount": 287}] },
-          "April":     { "basic": 6500, "bonus": 0,    "net": 6013, "detections": [{"reason": "غياب", "date": "2025-04-22", "amount": 487}] },
-          "May":       { "basic": 6500, "bonus": 450,  "net": 6463, "detections": [{"reason": "تأخير", "date": "2025-05-08", "amount": 487}] },
-          "June":      { "basic": 6500, "bonus": 0,    "net": 6013, "detections": [{"reason": "خصم إداري", "date": "2025-06-19", "amount": 487}] }
+          "January": {
+            "basic": 6500,
+            "bonus": 700,
+            "net": 6713,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-01-14",
+                "amount": 487
+              }
+            ]
+          },
+          "February": {
+            "basic": 6500,
+            "bonus": 0,
+            "net": 6013,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2025-02-05",
+                "amount": 487
+              }
+            ]
+          },
+          "March": {
+            "basic": 6500,
+            "bonus": 850,
+            "net": 6863,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-03-03",
+                "amount": 200
+              },
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2025-03-17",
+                "amount": 287
+              }
+            ]
+          },
+          "April": {
+            "basic": 6500,
+            "bonus": 0,
+            "net": 6013,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2025-04-22",
+                "amount": 487
+              }
+            ]
+          },
+          "May": {
+            "basic": 6500,
+            "bonus": 450,
+            "net": 6463,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-05-08",
+                "amount": 487
+              }
+            ]
+          },
+          "June": {
+            "basic": 6500,
+            "bonus": 0,
+            "net": 6013,
+            "detections": [
+              {
+                "reason": "خصم إداري",
+                "date": "2025-06-19",
+                "amount": 487
+              }
+            ]
+          }
         }
-      }
+      },
+      "password": "pass002"
     },
     {
       "id": "EMP003",
@@ -67,28 +505,232 @@
       "position": "أخصائية موارد بشرية",
       "salary": {
         "2024": {
-          "January":   { "basic": 5000, "bonus": 400,  "net": 5025, "detections": [{"reason": "تأخير", "date": "2024-01-16", "amount": 375}] },
-          "February":  { "basic": 5000, "bonus": 0,    "net": 4625, "detections": [{"reason": "غياب", "date": "2024-02-21", "amount": 375}] },
-          "March":     { "basic": 5000, "bonus": 600,  "net": 5225, "detections": [{"reason": "تأخير", "date": "2024-03-07", "amount": 375}] },
-          "April":     { "basic": 5000, "bonus": 0,    "net": 4625, "detections": [{"reason": "غياب نصف يوم", "date": "2024-04-18", "amount": 375}] },
-          "May":       { "basic": 5000, "bonus": 300,  "net": 4925, "detections": [{"reason": "تأخير", "date": "2024-05-28", "amount": 375}] },
-          "June":      { "basic": 5000, "bonus": 0,    "net": 4625, "detections": [{"reason": "غياب", "date": "2024-06-13", "amount": 375}] },
-          "July":      { "basic": 5200, "bonus": 350,  "net": 5160, "detections": [{"reason": "تأخير", "date": "2024-07-02", "amount": 390}] },
-          "August":    { "basic": 5200, "bonus": 0,    "net": 4810, "detections": [{"reason": "غياب", "date": "2024-08-27", "amount": 390}] },
-          "September": { "basic": 5200, "bonus": 0,    "net": 4810, "detections": [{"reason": "تأخير", "date": "2024-09-18", "amount": 390}] },
-          "October":   { "basic": 5200, "bonus": 700,  "net": 5510, "detections": [{"reason": "غياب", "date": "2024-10-09", "amount": 390}] },
-          "November":  { "basic": 5200, "bonus": 0,    "net": 4810, "detections": [{"reason": "تأخير", "date": "2024-11-14", "amount": 390}] },
-          "December":  { "basic": 5200, "bonus": 1200, "net": 6010, "detections": [{"reason": "تأخير", "date": "2024-12-03", "amount": 390}] }
+          "January": {
+            "basic": 5000,
+            "bonus": 400,
+            "net": 5025,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-01-16",
+                "amount": 375
+              }
+            ]
+          },
+          "February": {
+            "basic": 5000,
+            "bonus": 0,
+            "net": 4625,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-02-21",
+                "amount": 375
+              }
+            ]
+          },
+          "March": {
+            "basic": 5000,
+            "bonus": 600,
+            "net": 5225,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-03-07",
+                "amount": 375
+              }
+            ]
+          },
+          "April": {
+            "basic": 5000,
+            "bonus": 0,
+            "net": 4625,
+            "detections": [
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2024-04-18",
+                "amount": 375
+              }
+            ]
+          },
+          "May": {
+            "basic": 5000,
+            "bonus": 300,
+            "net": 4925,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-05-28",
+                "amount": 375
+              }
+            ]
+          },
+          "June": {
+            "basic": 5000,
+            "bonus": 0,
+            "net": 4625,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-06-13",
+                "amount": 375
+              }
+            ]
+          },
+          "July": {
+            "basic": 5200,
+            "bonus": 350,
+            "net": 5160,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-07-02",
+                "amount": 390
+              }
+            ]
+          },
+          "August": {
+            "basic": 5200,
+            "bonus": 0,
+            "net": 4810,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-08-27",
+                "amount": 390
+              }
+            ]
+          },
+          "September": {
+            "basic": 5200,
+            "bonus": 0,
+            "net": 4810,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-09-18",
+                "amount": 390
+              }
+            ]
+          },
+          "October": {
+            "basic": 5200,
+            "bonus": 700,
+            "net": 5510,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-10-09",
+                "amount": 390
+              }
+            ]
+          },
+          "November": {
+            "basic": 5200,
+            "bonus": 0,
+            "net": 4810,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-11-14",
+                "amount": 390
+              }
+            ]
+          },
+          "December": {
+            "basic": 5200,
+            "bonus": 1200,
+            "net": 6010,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-12-03",
+                "amount": 390
+              }
+            ]
+          }
         },
         "2025": {
-          "January":   { "basic": 5500, "bonus": 500,  "net": 5588, "detections": [{"reason": "غياب", "date": "2025-01-21", "amount": 412}] },
-          "February":  { "basic": 5500, "bonus": 0,    "net": 5088, "detections": [{"reason": "تأخير", "date": "2025-02-11", "amount": 412}] },
-          "March":     { "basic": 5500, "bonus": 650,  "net": 5738, "detections": [{"reason": "تأخير", "date": "2025-03-06", "amount": 180}, {"reason": "غياب نصف يوم", "date": "2025-03-24", "amount": 232}] },
-          "April":     { "basic": 5500, "bonus": 0,    "net": 5088, "detections": [{"reason": "غياب", "date": "2025-04-15", "amount": 412}] },
-          "May":       { "basic": 5500, "bonus": 350,  "net": 5438, "detections": [{"reason": "تأخير", "date": "2025-05-27", "amount": 412}] },
-          "June":      { "basic": 5500, "bonus": 0,    "net": 5088, "detections": [{"reason": "خصم إداري", "date": "2025-06-10", "amount": 412}] }
+          "January": {
+            "basic": 5500,
+            "bonus": 500,
+            "net": 5588,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2025-01-21",
+                "amount": 412
+              }
+            ]
+          },
+          "February": {
+            "basic": 5500,
+            "bonus": 0,
+            "net": 5088,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-02-11",
+                "amount": 412
+              }
+            ]
+          },
+          "March": {
+            "basic": 5500,
+            "bonus": 650,
+            "net": 5738,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-03-06",
+                "amount": 180
+              },
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2025-03-24",
+                "amount": 232
+              }
+            ]
+          },
+          "April": {
+            "basic": 5500,
+            "bonus": 0,
+            "net": 5088,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2025-04-15",
+                "amount": 412
+              }
+            ]
+          },
+          "May": {
+            "basic": 5500,
+            "bonus": 350,
+            "net": 5438,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-05-27",
+                "amount": 412
+              }
+            ]
+          },
+          "June": {
+            "basic": 5500,
+            "bonus": 0,
+            "net": 5088,
+            "detections": [
+              {
+                "reason": "خصم إداري",
+                "date": "2025-06-10",
+                "amount": 412
+              }
+            ]
+          }
         }
-      }
+      },
+      "password": "pass003"
     },
     {
       "id": "EMP004",
@@ -97,28 +739,242 @@
       "position": "محلل مالي",
       "salary": {
         "2024": {
-          "January":   { "basic": 6500, "bonus": 700,  "net": 6713, "detections": [{"reason": "تأخير", "date": "2024-01-24", "amount": 487}] },
-          "February":  { "basic": 6500, "bonus": 0,    "net": 6013, "detections": [{"reason": "غياب", "date": "2024-02-13", "amount": 487}] },
-          "March":     { "basic": 6500, "bonus": 900,  "net": 6913, "detections": [{"reason": "تأخير", "date": "2024-03-20", "amount": 487}] },
-          "April":     { "basic": 6500, "bonus": 0,    "net": 6013, "detections": [{"reason": "غياب نصف يوم", "date": "2024-04-29", "amount": 487}] },
-          "May":       { "basic": 6500, "bonus": 500,  "net": 6513, "detections": [{"reason": "تأخير", "date": "2024-05-07", "amount": 487}] },
-          "June":      { "basic": 6500, "bonus": 0,    "net": 6013, "detections": [{"reason": "غياب", "date": "2024-06-20", "amount": 487}] },
-          "July":      { "basic": 6800, "bonus": 600,  "net": 6890, "detections": [{"reason": "تأخير", "date": "2024-07-04", "amount": 340}, {"reason": "خصم إداري", "date": "2024-07-18", "amount": 170}] },
-          "August":    { "basic": 6800, "bonus": 0,    "net": 6290, "detections": [{"reason": "غياب", "date": "2024-08-08", "amount": 510}] },
-          "September": { "basic": 6800, "bonus": 0,    "net": 6290, "detections": [{"reason": "تأخير", "date": "2024-09-26", "amount": 510}] },
-          "October":   { "basic": 6800, "bonus": 1100, "net": 7390, "detections": [{"reason": "غياب", "date": "2024-10-30", "amount": 510}] },
-          "November":  { "basic": 6800, "bonus": 0,    "net": 6290, "detections": [{"reason": "تأخير", "date": "2024-11-19", "amount": 510}] },
-          "December":  { "basic": 6800, "bonus": 1800, "net": 8090, "detections": [{"reason": "تأخير", "date": "2024-12-09", "amount": 510}] }
+          "January": {
+            "basic": 6500,
+            "bonus": 700,
+            "net": 6713,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-01-24",
+                "amount": 487
+              }
+            ]
+          },
+          "February": {
+            "basic": 6500,
+            "bonus": 0,
+            "net": 6013,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-02-13",
+                "amount": 487
+              }
+            ]
+          },
+          "March": {
+            "basic": 6500,
+            "bonus": 900,
+            "net": 6913,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-03-20",
+                "amount": 487
+              }
+            ]
+          },
+          "April": {
+            "basic": 6500,
+            "bonus": 0,
+            "net": 6013,
+            "detections": [
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2024-04-29",
+                "amount": 487
+              }
+            ]
+          },
+          "May": {
+            "basic": 6500,
+            "bonus": 500,
+            "net": 6513,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-05-07",
+                "amount": 487
+              }
+            ]
+          },
+          "June": {
+            "basic": 6500,
+            "bonus": 0,
+            "net": 6013,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-06-20",
+                "amount": 487
+              }
+            ]
+          },
+          "July": {
+            "basic": 6800,
+            "bonus": 600,
+            "net": 6890,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-07-04",
+                "amount": 340
+              },
+              {
+                "reason": "خصم إداري",
+                "date": "2024-07-18",
+                "amount": 170
+              }
+            ]
+          },
+          "August": {
+            "basic": 6800,
+            "bonus": 0,
+            "net": 6290,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-08-08",
+                "amount": 510
+              }
+            ]
+          },
+          "September": {
+            "basic": 6800,
+            "bonus": 0,
+            "net": 6290,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-09-26",
+                "amount": 510
+              }
+            ]
+          },
+          "October": {
+            "basic": 6800,
+            "bonus": 1100,
+            "net": 7390,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-10-30",
+                "amount": 510
+              }
+            ]
+          },
+          "November": {
+            "basic": 6800,
+            "bonus": 0,
+            "net": 6290,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-11-19",
+                "amount": 510
+              }
+            ]
+          },
+          "December": {
+            "basic": 6800,
+            "bonus": 1800,
+            "net": 8090,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-12-09",
+                "amount": 510
+              }
+            ]
+          }
         },
         "2025": {
-          "January":   { "basic": 7100, "bonus": 800,  "net": 7368, "detections": [{"reason": "تأخير", "date": "2025-01-28", "amount": 532}] },
-          "February":  { "basic": 7100, "bonus": 0,    "net": 6568, "detections": [{"reason": "غياب", "date": "2025-02-20", "amount": 532}] },
-          "March":     { "basic": 7100, "bonus": 950,  "net": 7518, "detections": [{"reason": "تأخير", "date": "2025-03-05", "amount": 120}, {"reason": "غياب", "date": "2025-03-12", "amount": 312}, {"reason": "خصم إداري", "date": "2025-03-26", "amount": 100}] },
-          "April":     { "basic": 7100, "bonus": 0,    "net": 6568, "detections": [{"reason": "غياب", "date": "2025-04-17", "amount": 532}] },
-          "May":       { "basic": 7100, "bonus": 550,  "net": 7118, "detections": [{"reason": "تأخير", "date": "2025-05-22", "amount": 532}] },
-          "June":      { "basic": 7100, "bonus": 0,    "net": 6568, "detections": [{"reason": "غياب نصف يوم", "date": "2025-06-03", "amount": 532}] }
+          "January": {
+            "basic": 7100,
+            "bonus": 800,
+            "net": 7368,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-01-28",
+                "amount": 532
+              }
+            ]
+          },
+          "February": {
+            "basic": 7100,
+            "bonus": 0,
+            "net": 6568,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2025-02-20",
+                "amount": 532
+              }
+            ]
+          },
+          "March": {
+            "basic": 7100,
+            "bonus": 950,
+            "net": 7518,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-03-05",
+                "amount": 120
+              },
+              {
+                "reason": "غياب",
+                "date": "2025-03-12",
+                "amount": 312
+              },
+              {
+                "reason": "خصم إداري",
+                "date": "2025-03-26",
+                "amount": 100
+              }
+            ]
+          },
+          "April": {
+            "basic": 7100,
+            "bonus": 0,
+            "net": 6568,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2025-04-17",
+                "amount": 532
+              }
+            ]
+          },
+          "May": {
+            "basic": 7100,
+            "bonus": 550,
+            "net": 7118,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-05-22",
+                "amount": 532
+              }
+            ]
+          },
+          "June": {
+            "basic": 7100,
+            "bonus": 0,
+            "net": 6568,
+            "detections": [
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2025-06-03",
+                "amount": 532
+              }
+            ]
+          }
         }
-      }
+      },
+      "password": "pass004"
     },
     {
       "id": "EMP005",
@@ -127,28 +983,242 @@
       "position": "مصممة تجربة مستخدم",
       "salary": {
         "2024": {
-          "January":   { "basic": 5800, "bonus": 500,  "net": 5865, "detections": [{"reason": "تأخير", "date": "2024-01-31", "amount": 435}] },
-          "February":  { "basic": 5800, "bonus": 0,    "net": 5365, "detections": [{"reason": "غياب", "date": "2024-02-27", "amount": 435}] },
-          "March":     { "basic": 5800, "bonus": 700,  "net": 6065, "detections": [{"reason": "تأخير", "date": "2024-03-14", "amount": 435}] },
-          "April":     { "basic": 5800, "bonus": 0,    "net": 5365, "detections": [{"reason": "غياب نصف يوم", "date": "2024-04-24", "amount": 435}] },
-          "May":       { "basic": 5800, "bonus": 350,  "net": 5715, "detections": [{"reason": "تأخير", "date": "2024-05-15", "amount": 435}] },
-          "June":      { "basic": 5800, "bonus": 0,    "net": 5365, "detections": [{"reason": "غياب", "date": "2024-06-10", "amount": 435}] },
-          "July":      { "basic": 6000, "bonus": 450,  "net": 6000, "detections": [{"reason": "تأخير", "date": "2024-07-17", "amount": 250}, {"reason": "خصم إداري", "date": "2024-07-30", "amount": 200}] },
-          "August":    { "basic": 6000, "bonus": 0,    "net": 5550, "detections": [{"reason": "غياب", "date": "2024-08-01", "amount": 450}] },
-          "September": { "basic": 6000, "bonus": 0,    "net": 5550, "detections": [{"reason": "تأخير", "date": "2024-09-23", "amount": 450}] },
-          "October":   { "basic": 6000, "bonus": 950,  "net": 6500, "detections": [{"reason": "غياب", "date": "2024-10-14", "amount": 450}] },
-          "November":  { "basic": 6000, "bonus": 0,    "net": 5550, "detections": [{"reason": "تأخير", "date": "2024-11-07", "amount": 450}] },
-          "December":  { "basic": 6000, "bonus": 1600, "net": 7150, "detections": [{"reason": "تأخير", "date": "2024-12-18", "amount": 450}] }
+          "January": {
+            "basic": 5800,
+            "bonus": 500,
+            "net": 5865,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-01-31",
+                "amount": 435
+              }
+            ]
+          },
+          "February": {
+            "basic": 5800,
+            "bonus": 0,
+            "net": 5365,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-02-27",
+                "amount": 435
+              }
+            ]
+          },
+          "March": {
+            "basic": 5800,
+            "bonus": 700,
+            "net": 6065,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-03-14",
+                "amount": 435
+              }
+            ]
+          },
+          "April": {
+            "basic": 5800,
+            "bonus": 0,
+            "net": 5365,
+            "detections": [
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2024-04-24",
+                "amount": 435
+              }
+            ]
+          },
+          "May": {
+            "basic": 5800,
+            "bonus": 350,
+            "net": 5715,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-05-15",
+                "amount": 435
+              }
+            ]
+          },
+          "June": {
+            "basic": 5800,
+            "bonus": 0,
+            "net": 5365,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-06-10",
+                "amount": 435
+              }
+            ]
+          },
+          "July": {
+            "basic": 6000,
+            "bonus": 450,
+            "net": 6000,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-07-17",
+                "amount": 250
+              },
+              {
+                "reason": "خصم إداري",
+                "date": "2024-07-30",
+                "amount": 200
+              }
+            ]
+          },
+          "August": {
+            "basic": 6000,
+            "bonus": 0,
+            "net": 5550,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-08-01",
+                "amount": 450
+              }
+            ]
+          },
+          "September": {
+            "basic": 6000,
+            "bonus": 0,
+            "net": 5550,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-09-23",
+                "amount": 450
+              }
+            ]
+          },
+          "October": {
+            "basic": 6000,
+            "bonus": 950,
+            "net": 6500,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2024-10-14",
+                "amount": 450
+              }
+            ]
+          },
+          "November": {
+            "basic": 6000,
+            "bonus": 0,
+            "net": 5550,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-11-07",
+                "amount": 450
+              }
+            ]
+          },
+          "December": {
+            "basic": 6000,
+            "bonus": 1600,
+            "net": 7150,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2024-12-18",
+                "amount": 450
+              }
+            ]
+          }
         },
         "2025": {
-          "January":   { "basic": 6300, "bonus": 600,  "net": 6428, "detections": [{"reason": "غياب", "date": "2025-01-09", "amount": 472}] },
-          "February":  { "basic": 6300, "bonus": 0,    "net": 5828, "detections": [{"reason": "تأخير", "date": "2025-02-24", "amount": 472}] },
-          "March":     { "basic": 6300, "bonus": 750,  "net": 6578, "detections": [{"reason": "تأخير", "date": "2025-03-03", "amount": 50}, {"reason": "غياب", "date": "2025-03-10", "amount": 150}, {"reason": "خصم إداري", "date": "2025-03-18", "amount": 272}] },
-          "April":     { "basic": 6300, "bonus": 0,    "net": 5828, "detections": [{"reason": "غياب نصف يوم", "date": "2025-04-28", "amount": 472}] },
-          "May":       { "basic": 6300, "bonus": 400,  "net": 6228, "detections": [{"reason": "تأخير", "date": "2025-05-20", "amount": 472}] },
-          "June":      { "basic": 6300, "bonus": 0,    "net": 5828, "detections": [{"reason": "خصم إداري", "date": "2025-06-16", "amount": 472}] }
+          "January": {
+            "basic": 6300,
+            "bonus": 600,
+            "net": 6428,
+            "detections": [
+              {
+                "reason": "غياب",
+                "date": "2025-01-09",
+                "amount": 472
+              }
+            ]
+          },
+          "February": {
+            "basic": 6300,
+            "bonus": 0,
+            "net": 5828,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-02-24",
+                "amount": 472
+              }
+            ]
+          },
+          "March": {
+            "basic": 6300,
+            "bonus": 750,
+            "net": 6578,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-03-03",
+                "amount": 50
+              },
+              {
+                "reason": "غياب",
+                "date": "2025-03-10",
+                "amount": 150
+              },
+              {
+                "reason": "خصم إداري",
+                "date": "2025-03-18",
+                "amount": 272
+              }
+            ]
+          },
+          "April": {
+            "basic": 6300,
+            "bonus": 0,
+            "net": 5828,
+            "detections": [
+              {
+                "reason": "غياب نصف يوم",
+                "date": "2025-04-28",
+                "amount": 472
+              }
+            ]
+          },
+          "May": {
+            "basic": 6300,
+            "bonus": 400,
+            "net": 6228,
+            "detections": [
+              {
+                "reason": "تأخير",
+                "date": "2025-05-20",
+                "amount": 472
+              }
+            ]
+          },
+          "June": {
+            "basic": 6300,
+            "bonus": 0,
+            "net": 5828,
+            "detections": [
+              {
+                "reason": "خصم إداري",
+                "date": "2025-06-16",
+                "amount": 472
+              }
+            ]
+          }
         }
-      }
+      },
+      "password": "pass005"
     }
   ]
 }

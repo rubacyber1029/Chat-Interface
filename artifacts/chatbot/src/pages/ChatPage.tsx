@@ -1,20 +1,47 @@
 import { useState, useRef, useEffect } from 'react';
-import { SendHorizontal, Bot } from 'lucide-react';
+import { useLocation } from 'wouter';
+import { SendHorizontal, Bot, LogOut } from 'lucide-react';
 import { MessageBubble } from '../components/MessageBubble';
 import { TypingIndicator } from '../components/TypingIndicator';
 import { useChatbot, Message } from '../lib/chatbot';
 
 export default function ChatPage() {
-  const { processQuery, isDataLoaded } = useChatbot();
+  const [, navigate] = useLocation();
 
-  // رسالة الترحيب الافتراضية بالعربية
+  // ── التحقق من تسجيل الدخول ──────────────────────────────
+  const loggedInEmployeeId = localStorage.getItem('loggedInEmployeeId') ?? '';
+
+  useEffect(() => {
+    if (!loggedInEmployeeId) {
+      navigate('/login');
+    }
+  }, [loggedInEmployeeId, navigate]);
+
+  const { processQuery, isDataLoaded, currentEmployee } = useChatbot(loggedInEmployeeId);
+
+  // رسالة الترحيب الشخصية (تُحدَّث بمجرد تحميل بيانات الموظف)
+  const [welcomeUpdated, setWelcomeUpdated] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
     {
       id: 'welcome',
       role: 'bot',
-      content: 'مرحبًا 👋 أنا مساعد الموارد البشرية الذكي. اكتب رقم الموظف والشهر والسنة لعرض تفاصيل الراتب.',
+      content: 'مرحبًا 👋 أنا مساعد الموارد البشرية الذكي. اكتب الشهر والسنة لعرض تفاصيل راتبك.',
     },
   ]);
+
+  // تحديث رسالة الترحيب باسم الموظف بعد تحميل البيانات
+  useEffect(() => {
+    if (currentEmployee && !welcomeUpdated) {
+      setMessages([
+        {
+          id: 'welcome',
+          role: 'bot',
+          content: `مرحبًا ${currentEmployee.name} 👋 أنا مساعد الموارد البشرية الذكي. اكتب الشهر والسنة لعرض تفاصيل راتبك.`,
+        },
+      ]);
+      setWelcomeUpdated(true);
+    }
+  }, [currentEmployee, welcomeUpdated]);
 
   const [inputValue, setInputValue] = useState('');
   const [isThinking, setIsThinking] = useState(false);
@@ -32,6 +59,11 @@ export default function ChatPage() {
   useEffect(() => {
     inputRef.current?.focus();
   }, []);
+
+  const handleLogout = () => {
+    localStorage.removeItem('loggedInEmployeeId');
+    navigate('/login');
+  };
 
   const handleSend = () => {
     const text = inputValue.trim();
@@ -63,7 +95,7 @@ export default function ChatPage() {
 
       // إعادة التركيز على حقل الإدخال
       setTimeout(() => inputRef.current?.focus(), 10);
-    }, 1200 + Math.random() * 500); // تأخير من 1.2 إلى 1.7 ثانية
+    }, 1200 + Math.random() * 500);
   };
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
@@ -73,13 +105,16 @@ export default function ChatPage() {
     }
   };
 
+  // لا تعرض شيئاً حتى يتحقق من تسجيل الدخول
+  if (!loggedInEmployeeId) return null;
+
   return (
     /* dir="rtl" لجعل الواجهة من اليمين إلى اليسار */
     <div dir="rtl" className="flex flex-col h-[100dvh] w-full bg-background items-center font-sans">
       <div className="w-full h-full max-w-4xl flex flex-col bg-background sm:shadow-2xl relative overflow-hidden">
 
         {/* شريط العنوان */}
-        <header className="flex-none h-16 sm:h-20 bg-white border-b border-gray-100 flex items-center px-4 sm:px-8 z-10 shrink-0">
+        <header className="flex-none h-16 sm:h-20 bg-white border-b border-gray-100 flex items-center justify-between px-4 sm:px-8 z-10 shrink-0">
           <div className="flex items-center gap-4">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-bl from-indigo-500 to-violet-600 flex items-center justify-center shadow-sm text-white">
               <Bot size={22} />
@@ -94,6 +129,16 @@ export default function ChatPage() {
               </p>
             </div>
           </div>
+
+          {/* زر تسجيل الخروج */}
+          <button
+            onClick={handleLogout}
+            className="flex items-center gap-2 text-sm text-gray-500 hover:text-red-500 transition-colors px-3 py-2 rounded-lg hover:bg-red-50"
+            title="تسجيل الخروج"
+          >
+            <LogOut size={16} />
+            <span className="hidden sm:inline">خروج</span>
+          </button>
         </header>
 
         {/* منطقة الرسائل القابلة للتمرير */}
@@ -140,7 +185,7 @@ export default function ChatPage() {
               onChange={(e) => setInputValue(e.target.value)}
               onKeyDown={handleKeyDown}
               disabled={isThinking || !isDataLoaded}
-              placeholder="اكتب رقم الموظف والشهر والسنة..."
+              placeholder="اكتب الشهر والسنة... مثال: مارس 2025"
               className="flex-1 bg-transparent px-4 sm:px-6 py-3 text-[15px] text-gray-800 placeholder-gray-400 focus:outline-none disabled:opacity-50 text-right"
               data-testid="input-chat"
               dir="rtl"
